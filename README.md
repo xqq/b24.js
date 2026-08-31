@@ -1,3 +1,5 @@
+
+
 b24.js  [![npm](https://img.shields.io/npm/v/b24.js.svg?style=flat)](https://www.npmjs.com/package/b24.js)
 ======
 An HTML5 subtitle renderer for ARIB STD-B24 data packet, which is transmitted over the Digital TV Broadcasting in Japan.
@@ -61,7 +63,7 @@ npm run build
         for (var sample of data.samples) {
             b24Renderer.pushData(sample.pid, sample.data, sample.pts);
         }
-    }
+    });
 </script>
 ```
 
